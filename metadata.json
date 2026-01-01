@@ -1,0 +1,5 @@
+{
+  "name": "Copy of PPT Genius",
+  "description": "An application that allows users to upload a file (e.g., .txt, .md) and uses AI to automatically generate a downloadable PowerPoint presentation based on the file's content.",
+  "requestFramePermissions": []
+}
